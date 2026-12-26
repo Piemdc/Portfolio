@@ -24,7 +24,7 @@
     "tailwindcss": "^3.3.0"
   },
   "engines": {
-    "node": "22.x"
+    "node": "26.x"
   },
   "overrides": {
     "domutils": "^4.1.2",
